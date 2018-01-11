@@ -15,3 +15,7 @@ b. Tier 2 JCA. A Tier 2 JCA is a comprehensive capability area logically placed 
 
 
 [地址](https://definedterm.com/a/definition/93588)
+
+
+术语地址
+[地址](https://definedterm.com/a/document/10674)
