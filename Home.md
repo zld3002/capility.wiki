@@ -1,11 +1,11 @@
 Welcome to the capility wiki!
-jca 的wiki地址
+# jca 的wiki地址
 [地址](https://en.wikipedia.org/wiki/Joint_capability_areas)
 
-Joint Capability Area Attributes概念
+# Joint Capability Area Attributes概念
 [地址](http://acqnotes.com/acqnote/tasks/joint-capability-area-attributes-acqnotes)
 
-Joint Capability Area术语概念解释
+# Joint Capability Area术语概念解释
 
 JCAs are collections of similar capabilities logically grouped to support strategic investment decision-making, capabil- ity portfolio management, capability delegation, capability analysis (gap, excess, and major trades), and capabilities- based and operational planning. JCAs are intended to provide a common capabilities language for use across many related DOD activities and processes and are an integral part of the evolving capabilities-based planning process.
 
@@ -17,5 +17,5 @@ b. Tier 2 JCA. A Tier 2 JCA is a comprehensive capability area logically placed 
 [地址](https://definedterm.com/a/definition/93588)
 
 
-术语地址
+# 术语地址
 [地址](https://definedterm.com/a/document/10674)
