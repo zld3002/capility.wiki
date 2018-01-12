@@ -52,10 +52,10 @@ d.  The IR&G Roadmap effort is focused on improving the ability of DOD to establ
 To facilitate these improvements, the IR&G Roadmap Team is developing a capability portfolio framework for DOD decision making.  This framework will group all DOD activities in a set of Integrated Capability Portfolios (ICP) that is intended to enable the alignment of strategy to outcomes.  The JCA Baseline Reassessment will provide the common language for this framework.
 
 
-3.  Task.  Conduct a JCA Baseline Reassessment in collaboration with the IR&G Roadmap reform effort .  The task includes reassessing the current JCAs to ensure all DOD capabilities are clearly identified, defined, and cataloged into logical, manageable groups that facilitate capabilities-based processes and activities.  This effort will support the development of an enterprise-level framework and implementation plan that outlines how best to use JCAs across the spectrum of defense decision-making in a capability based environment.
+# 3.  Task.  Conduct a JCA Baseline Reassessment in collaboration with the IR&G Roadmap reform effort .  The task includes reassessing the current JCAs to ensure all DOD capabilities are clearly identified, defined, and cataloged into logical, manageable groups that facilitate capabilities-based processes and activities.  This effort will support the development of an enterprise-level framework and implementation plan that outlines how best to use JCAs across the spectrum of defense decision-making in a capability based environment.
 
 
-4.  Guiding Principles.  Apply the following guiding principles to the baseline reassessment and ensure the JCAs are modified as necessary to meet the purpose of providing a common framework that permits DOD to communicate in a common language.
+# 4.  Guiding Principles.  Apply the following guiding principles to the baseline reassessment and ensure the JCAs are modified as necessary to meet the purpose of providing a common framework that permits DOD to communicate in a common language.
 
 a.  Use the current JCAs as a point of departure for the baseline reassessment.
 
@@ -76,7 +76,7 @@ h.  Consider IR&G portfolio management test case results as available.
 i.  Consider results of the Universal Joint Task List (UJTL, CJCSM 3500.04D) to JCA mapping effort.
 
 
-5.  Methodology.
+# 5.  Methodology.
 
 a.  Develop TOR.
 
@@ -112,7 +112,7 @@ b.  Initiate JCA Baseline Reassessment.
 
 (6)  Decision brief to the Deputies Advisory Working Group (DAWG) on the functional approach and initial top level of the JCA framework in conjunction with IR&G presentation of proposed ICP framework and data strategy.
 
-c.  Expand JCA Baseline Reassessment core team as appropriate to continue the baseline reassessment.
+# c.  Expand JCA Baseline Reassessment core team as appropriate to continue the baseline reassessment.
 
 (1)  Conduct JCA workshops to accomplish the following:
 
@@ -138,7 +138,7 @@ d.	Finalize JCA Baseline Reassessment.
 Figure 1.  JCA Baseline Reassessment Major Actions Timeline 
 
 
-6.  Framework Rules.
+# 6.  Framework Rules.
 
 a.  All JCA definitions will begin with the “ability to.”
 
@@ -149,7 +149,7 @@ c.  JCAs cannot be repeated throughout the framework.  Supporting JCA relationsh
 d.  Decompose JCAs by logically breaking them down to their sub-components.  This will further scope, bound, and clarify JCAs by providing greater granularity and facilitate detailed analysis.  Decomposition of JCAs should continue until a group of distinct joint capabilities is reached.  The number of levels required to decompose a top level JCA down to its component capabilities is not a constant across the JCAs.
 
 
-7.  Responsibilities.
+# 7.  Responsibilities.
 
 a.  OSD.  Partner with Joint Staff by participating in the JCA Baseline Reassessment.
 
@@ -186,7 +186,7 @@ h.  Other stakeholders.  Participate in the JCA Baseline Reassessment as necessa
 
 8.  Definitions.
 
-Capability.  The ability to achieve a desired effect under specified standards and conditions through combinations of means and ways to perform a set of tasks.  (CJCSI 3010.02B)   (See figure 2)
+# Capability.  The ability to achieve a desired effect under specified standards and conditions through combinations of means and ways to perform a set of tasks.  (CJCSI 3010.02B)   (See figure 2)
 
 
 Figure 2.  Derived from “…tasks are executed to create effects to achieve objectives to attain an end state” (JP 3-0)
